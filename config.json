@@ -1,0 +1,40 @@
+{
+  "lever_boards": {
+    "Bosta": "Bosta",
+    "Contentsquare": "contentsquare",
+    "Yassir": "Yassir"
+  },
+  "greenhouse_boards": {},
+  "workable_boards": {
+    "Nawy Real Estate": "nawy-real-estate",
+    "SSC HR": "ssc-hr",
+    "RemoFirst": "remofirst",
+    "Dubizzle MENA": "dubizzlemena",
+    "invygo": "invygo",
+    "Mrsool": "mrsool-3",
+    "Integrant": "integrant",
+    "Dsquares": "dsquares-loyalty-dmcc"
+  },
+  "jobicy": true,
+  "arbeitnow": true,
+  "jooble_keywords": [
+    "Data Analyst",
+    "Data Engineer",
+    "BI Analyst",
+    "Data Scientist",
+    "Machine Learning Engineer"
+  ],
+  "linkedin_imap": false,
+  "telegram_linkedin_review": false,
+  "remote_eligible": true,
+  "interval_minutes": 60,
+  "max_age_days": 21,
+  "direct_board_max_age_days": 90,
+  "min_score": 55,
+  "alert_limit": 8,
+  "gemini_model": "gemini-2.5-flash",
+  "ai_interval_hours": 6,
+  "ai_max_jobs": 8,
+  "henkel_enrichment": false,
+  "himalayas": true
+}

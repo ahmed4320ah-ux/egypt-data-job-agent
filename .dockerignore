@@ -1,0 +1,16 @@
+.env
+.env.*
+profiles.local.json
+*.eml
+*service-account*.json
+data/
+__pycache__/
+
+*.xlsx
+*.inspect.ndjson
+*.log*
+*.bak
+*.local
+node_modules/
+.radar-work-*/
+.google-staging/
